@@ -1,0 +1,397 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Анна",
+      "age": 22,
+      "city": "Воронеж",
+      "interests": [
+        "музыка",
+        "кино",
+        "путешествия",
+        "книги"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person1"
+        },
+        {
+          "platform": "vk",
+          "handle": "person1"
+        }
+      ],
+      "friendIds": [
+        2,
+        3
+      ],
+      "photos": [
+        {
+          "id": 1001,
+          "url": "https://example.org/photos/1.jpg",
+          "likedBy": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Борис",
+      "age": 24,
+      "city": "Воронеж",
+      "interests": [
+        "кино",
+        "спорт",
+        "программирование"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person2"
+        }
+      ],
+      "friendIds": [
+        1,
+        3,
+        4
+      ],
+      "photos": [
+        {
+          "id": 1002,
+          "url": "https://example.org/photos/2.jpg",
+          "likedBy": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Вера",
+      "age": 21,
+      "city": "Москва",
+      "interests": [
+        "музыка",
+        "кино",
+        "фотография"
+      ],
+      "contacts": [
+        {
+          "platform": "vk",
+          "handle": "person3"
+        }
+      ],
+      "friendIds": [
+        1,
+        2,
+        5
+      ],
+      "photos": [
+        {
+          "id": 1003,
+          "url": "https://example.org/photos/3.jpg",
+          "likedBy": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Глеб",
+      "age": 25,
+      "city": "Воронеж",
+      "interests": [
+        "музыка",
+        "спорт",
+        "книги"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person4"
+        }
+      ],
+      "friendIds": [
+        2,
+        5,
+        6
+      ],
+      "photos": [
+        {
+          "id": 1004,
+          "url": "https://example.org/photos/4.jpg",
+          "likedBy": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Дарья",
+      "age": 23,
+      "city": "Москва",
+      "interests": [
+        "музыка",
+        "фотография",
+        "путешествия"
+      ],
+      "contacts": [
+        {
+          "platform": "vk",
+          "handle": "person5"
+        }
+      ],
+      "friendIds": [
+        3,
+        4,
+        6
+      ],
+      "photos": [
+        {
+          "id": 1005,
+          "url": "https://example.org/photos/5.jpg",
+          "likedBy": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Егор",
+      "age": 27,
+      "city": "Воронеж",
+      "interests": [
+        "книги",
+        "спорт",
+        "путешествия"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person6"
+        }
+      ],
+      "friendIds": [
+        4,
+        5
+      ],
+      "photos": [
+        {
+          "id": 1006,
+          "url": "https://example.org/photos/6.jpg",
+          "likedBy": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Жанна",
+      "age": 20,
+      "city": "Казань",
+      "interests": [
+        "танцы",
+        "кулинария",
+        "музыка"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person7"
+        }
+      ],
+      "friendIds": [
+        8,
+        9
+      ],
+      "photos": [
+        {
+          "id": 1007,
+          "url": "https://example.org/photos/7.jpg",
+          "likedBy": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Илья",
+      "age": 26,
+      "city": "Казань",
+      "interests": [
+        "танцы",
+        "спорт",
+        "путешествия"
+      ],
+      "contacts": [
+        {
+          "platform": "vk",
+          "handle": "person8"
+        }
+      ],
+      "friendIds": [
+        7,
+        9
+      ],
+      "photos": [
+        {
+          "id": 1008,
+          "url": "https://example.org/photos/8.jpg",
+          "likedBy": [
+            7,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Кира",
+      "age": 22,
+      "city": "Казань",
+      "interests": [
+        "музыка",
+        "кулинария",
+        "рисование"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person9"
+        }
+      ],
+      "friendIds": [
+        7,
+        8
+      ],
+      "photos": [
+        {
+          "id": 1009,
+          "url": "https://example.org/photos/9.jpg",
+          "likedBy": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Лев",
+      "age": 29,
+      "city": "Самара",
+      "interests": [
+        "настольные игры",
+        "шахматы"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person10"
+        }
+      ],
+      "friendIds": [],
+      "photos": [
+        {
+          "id": 1010,
+          "url": "https://example.org/photos/10.jpg",
+          "likedBy": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Мария",
+      "age": 23,
+      "city": "Москва",
+      "interests": [
+        "музыка",
+        "кино",
+        "книги"
+      ],
+      "contacts": [
+        {
+          "platform": "vk",
+          "handle": "person11"
+        }
+      ],
+      "friendIds": [],
+      "photos": [
+        {
+          "id": 1011,
+          "url": "https://example.org/photos/11.jpg",
+          "likedBy": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Никита",
+      "age": 24,
+      "city": "Тула",
+      "interests": [
+        "путешествия",
+        "шахматы"
+      ],
+      "contacts": [
+        {
+          "platform": "telegram",
+          "handle": "person12"
+        }
+      ],
+      "friendIds": [
+        13
+      ],
+      "photos": [
+        {
+          "id": 1012,
+          "url": "https://example.org/photos/12.jpg",
+          "likedBy": [
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Ольга",
+      "age": 25,
+      "city": "Тула",
+      "interests": [
+        "путешествия",
+        "рисование"
+      ],
+      "contacts": [
+        {
+          "platform": "vk",
+          "handle": "person13"
+        }
+      ],
+      "friendIds": [
+        12
+      ],
+      "photos": [
+        {
+          "id": 1013,
+          "url": "https://example.org/photos/13.jpg",
+          "likedBy": [
+            12
+          ]
+        }
+      ]
+    }
+  ]
+}
