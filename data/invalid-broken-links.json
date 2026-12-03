@@ -1,0 +1,14 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Тест",
+      "age": 24,
+      "city": "Воронеж",
+      "interests": ["музыка"],
+      "contacts": [],
+      "friendIds": [999],
+      "photos": []
+    }
+  ]
+}
